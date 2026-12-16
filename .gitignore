@@ -125,8 +125,8 @@ nb-configuration.xml
 /results/
 /phpunit*.xml
 
-/logs/*
 /public/download
-/public/assets
-/public/*.config
-/public/.well-known
+/logs/*
+*.sql
+/writable/logs/*
+/.env
